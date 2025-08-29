@@ -1,0 +1,96 @@
+.tourism-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+  will-change: transform;
+  position: relative;
+}
+
+.tourism-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 20px;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(147, 51, 234, 0.1);
+  transition: box-shadow 0.35s ease;
+}
+
+.tourism-card:hover::before {
+  box-shadow: inset 0 0 0 1px rgba(147, 51, 234, 0.3);
+}
+
+.tourism-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+.tourism-img-wrapper {
+  height: 200px;
+  overflow: hidden;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tourism-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+.tourism-card:hover .tourism-img {
+  transform: scale(1.08) rotate(0.5deg);
+  filter: brightness(1.05);
+}
+
+.tourism-content {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tourism-content h3 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #111827;
+  font-weight: 700;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.tourism-card:hover .tourism-content h3 {
+  color: #9333ea;
+}
+
+.tourism-content p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.tourism-btn {
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #9333ea;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  align-self: flex-start;
+  box-shadow: 0 4px 12px rgba(147, 51, 234, 0.25);
+}
+
+.tourism-btn:hover {
+  background: #6b21a8;
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(107, 33, 168, 0.35);
+}

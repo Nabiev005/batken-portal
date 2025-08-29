@@ -1,0 +1,22 @@
+.transport {
+  padding: 20px;
+}
+
+.transport h2 {
+  text-align: center;
+  color: #047857;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.transport p {
+  text-align: center;
+  color: #374151;
+  margin-bottom: 30px;
+}
+
+.transport-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}

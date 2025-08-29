@@ -1,0 +1,22 @@
+.services {
+  padding: 20px;
+}
+
+.services h2 {
+  text-align: center;
+  color: #1e3a8a;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.services p {
+  text-align: center;
+  color: #374151;
+  margin-bottom: 30px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}

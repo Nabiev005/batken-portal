@@ -1,0 +1,18 @@
+.tourism-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+.tourism-page h2 {
+  font-size: 1.8rem;
+  color: #9333ea;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.tourism-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}

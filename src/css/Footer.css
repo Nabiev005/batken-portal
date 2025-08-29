@@ -1,0 +1,63 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* Контентти өйдө-ылдый созот */
+}
+
+
+
+
+.footer {
+  padding: 20px 30px;
+  background: linear-gradient(90deg, #9333ea, #2563eb);
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer .socials {
+  display: flex;
+  gap: 15px;
+  margin: 5px 0;
+}
+
+.footer .socials a {
+  color: white;
+  font-size: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.footer .socials a:hover {
+  transform: scale(1.3);
+}
+
+/* Mobile адаптив */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer .socials {
+    margin-top: 10px;
+  }
+}
